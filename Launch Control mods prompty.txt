@@ -1,0 +1,6 @@
+I have a Novation launch control xl, and I'd like a bitwig control surface script built for it.
+The programmer's guide for this is at /Users/peternyboer/Documents/GitHub/bitwig-launchctl/launch_control_xl_3_programmer_s_reference_guide-pdf_en.pdf
+In this repo /Users/peternyboer/Documents/GitHub/bitwig-extensions there is a directory /Users/peternyboer/Documents/GitHub/bitwig-extensions/src/main/java/com/bitwig/extensions/controllers/novation/launchcontrolxlmk3 with source for the built-in remote script, which can provide a starting point, since all I'm doing is modifying it.
+Here's how I'd like this to work.
+It is a variation on the DAW Control Mode as detailed in /Users/peternyboer/Documents/GitHub/bitwig-launchctl/Launch Control XL 3 bitwig guide.pdf
+However I'd like to rearrange the remote controls. Instead of 8 remotes occupying rows, I'd like two 4x2 grids of remotes. The 3rd row should be split, with the first fo.ur knobs controlling the sends on the selected track, and the next four knobs controlling remotes 1 and 2 for send tracks 1 and 2. This is explained in the illustration /Users/peternyboer/Documents/GitHub/bitwig-launchctl/Launch Control mods.svg
