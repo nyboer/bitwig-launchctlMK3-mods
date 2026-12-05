@@ -185,6 +185,15 @@ public class LaunchControlMidiProcessor {
     
     private void startDawMode() {
         midiOut.sendSysex(NOVATION_HEADER + "02 7F F7");
+        setBaseMode(BaseMode.DAW);
+    }
+    
+    /**
+     * Switches the device to the given base mode (Mixer / DAW Control) and notifies listeners.
+     */
+    public void setBaseMode(final BaseMode mode) {
+        midiOut.sendMidi(0xB6, 0x1E, mode == BaseMode.MIXER ? 0x01 : 0x02);
+        this.modeListeners.forEach(listener -> listener.accept(mode));
     }
     
     public void sendMidi(final int status, final int data1, final int data2) {

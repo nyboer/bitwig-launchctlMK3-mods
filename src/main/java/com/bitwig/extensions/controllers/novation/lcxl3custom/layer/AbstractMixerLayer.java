@@ -24,7 +24,7 @@ public abstract class AbstractMixerLayer extends Layer {
     protected final DisplayControl displayControl;
     protected int armHeld = 0;
     protected int soloHeld = 0;
-    protected BaseMode mode = BaseMode.MIXER;
+    protected BaseMode mode = BaseMode.DAW;
     protected final BasicIntegerValue selectedTrackIndex = new BasicIntegerValue();
     protected final RgbState[] trackColors = new RgbState[8];
     
