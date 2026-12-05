@@ -105,6 +105,7 @@ com/bitwig/extensions/framework/di/Context$ComponentClosure.class
 com/bitwig/extensions/framework/values/BooleanValueObject.class
 com/bitwig/extensions/framework/MusicalScale.class
 com/bitwig/extensions/framework/BooleanSupplierToPropertyBinding.class
+com/bitwig/extensions/controllers/novation/lcxl3custom/TdsShiftLink.class
 com/bitwig/extensions/framework/di/ViewPositionListener.class
 com/bitwig/extensions/framework/HarwareActionBinding.class
 com/bitwig/extensions/controllers/novation/lcxl3custom/control/LaunchAbsoluteEncoder.class

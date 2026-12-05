@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project name="maven-antrun-" default="main">
   <target name="main">
-    <copy file="/Users/peternyboer/Documents/GitHub/bitwig-launchctl/target/LaunchControlXL3Custom.jar" tofile="/Users/peternyboer/Documents/GitHub/bitwig-launchctl/target/LaunchControlXL3Custom.bwextension" />
+    <copy file="/Users/peternyboer/Documents/GitHub/bitwig-launchctl/bitwig-launchctlMK3-mods/target/LaunchControlXL3Custom.jar" tofile="/Users/peternyboer/Documents/GitHub/bitwig-launchctl/bitwig-launchctlMK3-mods/target/LaunchControlXL3Custom.bwextension" />
   </target>
 </project>
