@@ -20,6 +20,9 @@ row 3   sends 1-4 of selected track |  FX track 1 remotes 1-2 | FX track 2 remot
 * Page ▲/▼ steps the remote page; Shift + Page ▲/▼ selects the previous/next device. Track ◀/▶ selects tracks.
 * The stock transport functions on row 3 (position, zoom, loop, marker, tempo) aren't available in this mode.
 * DAW Mixer mode is unchanged.
+* Shift is forwarded over OSC to the TDS-8 Remotes script (`/lcxl/shift 1` on press, `0` on
+  release, to `127.0.0.1:8004`), which then shows clip names. Settings: **TDS-8 Remotes → Send Shift
+  to TDS-8** (On/Off) and **OSC port**. See `TdsShiftLink.java`.
 
 The changes are in `layer/Remotes.java` (grid mapping), `layer/SendRow.java` (row 3),
 `layer/XlDawControlLayer.java`, `bindings/ColorValueLightBinding.java` and `display/GradientColor.java`.
